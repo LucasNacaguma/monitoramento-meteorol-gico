@@ -1,0 +1,32 @@
+# Ambiente e segredos
+.env
+.env.airflow
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+
+# Airflow (metadados locais gerados ao rodar airflow standalone)
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+standalone_admin_password.txt
+logs/dag_processor_manager/
+logs/scheduler/
+
+# Dados gerados em tempo de execução (não versionados - ver README)
+data/raw/*.json
+data/processed/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs do pipeline
+logs/*.log
+!logs/.gitkeep
+
+# Sistema
+.DS_Store

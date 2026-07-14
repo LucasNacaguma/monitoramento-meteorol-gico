@@ -1,0 +1,17 @@
+# Dependências da aplicação (extract / transform / load)
+requests==2.32.3
+tenacity==8.5.0
+pandas==2.2.2
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
+pytest==8.2.2
+
+# O Apache Airflow NÃO entra aqui de propósito: ele tem um arquivo de
+# "constraints" próprio por versão de Python, e instalar com pip install -r
+# sem esse arquivo costuma quebrar dependências. Instale-o separadamente
+# seguindo o comando oficial (veja a seção "Instalação" do README):
+#
+#   AIRFLOW_VERSION=2.9.3
+#   PYTHON_VERSION="$(python --version | cut -d ' ' -f2 | cut -d '.' -f1-2)"
+#   CONSTRAINT_URL="https://raw.githubusercontent.com/apache/airflow/constraints-${AIRFLOW_VERSION}/constraints-${PYTHON_VERSION}.txt"
+#   pip install "apache-airflow==${AIRFLOW_VERSION}" --constraint "${CONSTRAINT_URL}"
